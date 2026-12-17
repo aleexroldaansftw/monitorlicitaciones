@@ -17459,7 +17459,7 @@
       "fecha_publicacion": "2026-12-07",
       "junta_aclaraciones": "2026-12-10",
       "apertura": "2026-12-15",
-      "fallo": null,
+      "fallo": "2026-12-16",
       "junta_prog": "2026-12-10",
       "apertura_prog": "2026-12-15",
       "fallo_prog": null,
@@ -17477,7 +17477,7 @@
       "fecha_publicacion": "2026-12-07",
       "junta_aclaraciones": "2026-12-10",
       "apertura": "2026-12-15",
-      "fallo": null,
+      "fallo": "2026-12-16",
       "junta_prog": "2026-12-10",
       "apertura_prog": "2026-12-15",
       "fallo_prog": null,
@@ -17495,7 +17495,7 @@
       "fecha_publicacion": "2026-12-07",
       "junta_aclaraciones": "2026-12-10",
       "apertura": "2026-12-15",
-      "fallo": null,
+      "fallo": "2026-12-16",
       "junta_prog": "2026-12-10",
       "apertura_prog": "2026-12-15",
       "fallo_prog": null,
@@ -17513,7 +17513,7 @@
       "fecha_publicacion": "2026-12-07",
       "junta_aclaraciones": "2026-12-10",
       "apertura": "2026-12-15",
-      "fallo": null,
+      "fallo": "2026-12-16",
       "junta_prog": "2026-12-10",
       "apertura_prog": "2026-12-15",
       "fallo_prog": null,
@@ -17549,7 +17549,7 @@
       "fecha_publicacion": "2026-12-07",
       "junta_aclaraciones": "2026-12-10",
       "apertura": "2026-12-15",
-      "fallo": null,
+      "fallo": "2026-12-16",
       "junta_prog": "2026-12-10",
       "apertura_prog": "2026-12-15",
       "fallo_prog": null,
@@ -17584,7 +17584,7 @@
       "convocatoria": "190",
       "fecha_publicacion": "2026-12-08",
       "junta_aclaraciones": "2026-12-11",
-      "apertura": null,
+      "apertura": "2026-12-16",
       "fallo": null,
       "junta_prog": "2026-12-11",
       "apertura_prog": "2026-12-16",
@@ -17602,7 +17602,7 @@
       "convocatoria": "190",
       "fecha_publicacion": "2026-12-08",
       "junta_aclaraciones": "2026-12-11",
-      "apertura": null,
+      "apertura": "2026-12-16",
       "fallo": null,
       "junta_prog": "2026-12-11",
       "apertura_prog": "2026-12-16",
@@ -17620,7 +17620,7 @@
       "convocatoria": "190",
       "fecha_publicacion": "2026-12-08",
       "junta_aclaraciones": "2026-12-11",
-      "apertura": null,
+      "apertura": "2026-12-16",
       "fallo": null,
       "junta_prog": "2026-12-11",
       "apertura_prog": "2026-12-16",
@@ -17638,7 +17638,7 @@
       "convocatoria": "190",
       "fecha_publicacion": "2026-12-08",
       "junta_aclaraciones": "2026-12-11",
-      "apertura": null,
+      "apertura": "2026-12-16",
       "fallo": null,
       "junta_prog": "2026-12-11",
       "apertura_prog": "2026-12-16",
@@ -17656,7 +17656,7 @@
       "convocatoria": "190",
       "fecha_publicacion": "2026-12-08",
       "junta_aclaraciones": "2026-12-11",
-      "apertura": null,
+      "apertura": "2026-12-16",
       "fallo": null,
       "junta_prog": "2026-12-11",
       "apertura_prog": "2026-12-16",
@@ -17674,7 +17674,7 @@
       "convocatoria": "190",
       "fecha_publicacion": "2026-12-08",
       "junta_aclaraciones": "2026-12-11",
-      "apertura": null,
+      "apertura": "2026-12-16",
       "fallo": null,
       "junta_prog": "2026-12-11",
       "apertura_prog": "2026-12-16",
@@ -17692,7 +17692,7 @@
       "convocatoria": "190",
       "fecha_publicacion": "2026-12-08",
       "junta_aclaraciones": "2026-12-11",
-      "apertura": null,
+      "apertura": "2026-12-16",
       "fallo": null,
       "junta_prog": "2026-12-11",
       "apertura_prog": "2026-12-16",
@@ -17710,7 +17710,7 @@
       "convocatoria": "190",
       "fecha_publicacion": "2026-12-08",
       "junta_aclaraciones": "2026-12-11",
-      "apertura": null,
+      "apertura": "2026-12-16",
       "fallo": null,
       "junta_prog": "2026-12-11",
       "apertura_prog": "2026-12-16",
@@ -17728,7 +17728,7 @@
       "convocatoria": "190",
       "fecha_publicacion": "2026-12-08",
       "junta_aclaraciones": "2026-12-12",
-      "apertura": null,
+      "apertura": "2026-12-16",
       "fallo": null,
       "junta_prog": "2026-12-11",
       "apertura_prog": "2026-12-16",
@@ -17943,7 +17943,7 @@
       "numero": "EA-913003989-N1041-2026",
       "convocatoria": "193",
       "fecha_publicacion": "2026-12-11",
-      "junta_aclaraciones": null,
+      "junta_aclaraciones": "2026-12-16",
       "apertura": null,
       "fallo": null,
       "junta_prog": "2026-12-16",
@@ -17961,7 +17961,7 @@
       "numero": "EA-913003989-N1042-2026",
       "convocatoria": "193",
       "fecha_publicacion": "2026-12-11",
-      "junta_aclaraciones": null,
+      "junta_aclaraciones": "2026-12-16",
       "apertura": null,
       "fallo": null,
       "junta_prog": "2026-12-16",
@@ -17979,7 +17979,7 @@
       "numero": "EA-913003989-N1043-2026",
       "convocatoria": "193",
       "fecha_publicacion": "2026-12-11",
-      "junta_aclaraciones": null,
+      "junta_aclaraciones": "2026-12-16",
       "apertura": null,
       "fallo": null,
       "junta_prog": "2026-12-16",
@@ -17997,7 +17997,7 @@
       "numero": "EA-913003989-N1044-2026",
       "convocatoria": "193",
       "fecha_publicacion": "2026-12-11",
-      "junta_aclaraciones": null,
+      "junta_aclaraciones": "2026-12-16",
       "apertura": null,
       "fallo": null,
       "junta_prog": "2026-12-16",
@@ -18015,7 +18015,7 @@
       "numero": "EA-913003989-N1045-2026",
       "convocatoria": "193",
       "fecha_publicacion": "2026-12-11",
-      "junta_aclaraciones": null,
+      "junta_aclaraciones": "2026-12-16",
       "apertura": null,
       "fallo": null,
       "junta_prog": "2026-12-16",
@@ -18033,7 +18033,7 @@
       "numero": "EA-913003989-N1046-2026",
       "convocatoria": "193",
       "fecha_publicacion": "2026-12-11",
-      "junta_aclaraciones": null,
+      "junta_aclaraciones": "2026-12-16",
       "apertura": null,
       "fallo": null,
       "junta_prog": "2026-12-16",
@@ -18051,7 +18051,7 @@
       "numero": "EA-913003989-N1047-2026",
       "convocatoria": "193",
       "fecha_publicacion": "2026-12-11",
-      "junta_aclaraciones": null,
+      "junta_aclaraciones": "2026-12-16",
       "apertura": null,
       "fallo": null,
       "junta_prog": "2026-12-16",
@@ -18069,7 +18069,7 @@
       "numero": "EA-913003989-N1048-2026",
       "convocatoria": "193",
       "fecha_publicacion": "2026-12-11",
-      "junta_aclaraciones": null,
+      "junta_aclaraciones": "2026-12-16",
       "apertura": null,
       "fallo": null,
       "junta_prog": "2026-12-16",
@@ -18133,9 +18133,9 @@
       "objeto": "Bienes Informáticos",
       "solicitante": "la Procuraduría General de Justicia del Estado de Hidalgo",
       "fecha_detectada": "2026-12-16",
-      "intentos_pdf": 1,
       "junta_hora": "14:30",
-      "apertura_hora": "11:30"
+      "apertura_hora": "11:30",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1052-2026": {
       "numero": "EA-913003989-N1052-2026",
@@ -18151,9 +18151,9 @@
       "objeto": "Cuotas al Seguro de Vida de los Cuerpos de Seguridad y Procuración de Justicia",
       "solicitante": "la Dirección General de Recursos Humanos de la Oficialía Mayor del Gobierno del Estado de Hidalgo",
       "fecha_detectada": "2026-12-16",
-      "intentos_pdf": 1,
       "junta_hora": "15:00",
-      "apertura_hora": "12:00"
+      "apertura_hora": "12:00",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1053-2026": {
       "numero": "EA-913003989-N1053-2026",
@@ -18169,8 +18169,8 @@
       "objeto": "Bienes Informáticos, Licencias Informáticas e Intelectuales, Refacciones y Accesorios Menores de Equipo de Cómputo y Tecnologías de la Información",
       "solicitante": "la Dirección General de Innovación Gubernamental de la Oficialía Mayor del Poder Ejecutivo del Estado de Hidalgo",
       "fecha_detectada": "2026-12-16",
-      "intentos_pdf": 1,
-      "junta_hora": "15:30"
+      "junta_hora": "15:30",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1054-2026": {
       "numero": "EA-913003989-N1054-2026",
@@ -18186,9 +18186,9 @@
       "objeto": "Servicios Integrales de Telecomunicaciones y Redes de Transporte de Información",
       "solicitante": "la Dirección General de Innovación Gubernamental de la Oficialía Mayor del Poder Ejecutivo del Estado de Hidalgo",
       "fecha_detectada": "2026-12-16",
-      "intentos_pdf": 1,
       "junta_hora": "16:00",
-      "apertura_hora": "13:00"
+      "apertura_hora": "13:00",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1055-2026": {
       "numero": "EA-913003989-N1055-2026",
@@ -18204,9 +18204,9 @@
       "objeto": "Servicio de Telefonía IP",
       "solicitante": "la Dirección General de Innovación Gubernamental de la Oficialía Mayor del Poder Ejecutivo del Estado de Hidalgo",
       "fecha_detectada": "2026-12-16",
-      "intentos_pdf": 1,
       "junta_hora": "16:30",
-      "apertura_hora": "13:30"
+      "apertura_hora": "13:30",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1056-2026": {
       "numero": "EA-913003989-N1056-2026",
@@ -18222,9 +18222,9 @@
       "objeto": "Bienes Informáticos",
       "solicitante": "la Dirección General de Innovación Gubernamental de la Oficialía Mayor del Poder Ejecutivo del Estado de Hidalgo",
       "fecha_detectada": "2026-12-16",
-      "intentos_pdf": 1,
       "junta_hora": "17:00",
-      "apertura_hora": "14:00"
+      "apertura_hora": "14:00",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1057-2026": {
       "numero": "EA-913003989-N1057-2026",
@@ -18240,9 +18240,9 @@
       "objeto": "Equipos y Aparatos de Comunicación y Telecomunicación",
       "solicitante": "la Dirección General de Innovación Gubernamental de la Oficialía Mayor del Poder Ejecutivo del Estado de Hidalgo",
       "fecha_detectada": "2026-12-16",
-      "intentos_pdf": 1,
       "junta_hora": "17:30",
-      "apertura_hora": "14:30"
+      "apertura_hora": "14:30",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1058-2026": {
       "numero": "EA-913003989-N1058-2026",
@@ -18258,9 +18258,9 @@
       "objeto": "Caja Refrigerante",
       "solicitante": "la División Científica de la Agencia de Investigación Criminal de la Procuraduría General de Justicia del Estado de Hidalgo",
       "fecha_detectada": "2026-12-16",
-      "intentos_pdf": 1,
       "junta_hora": "18:00",
-      "apertura_hora": "15:00"
+      "apertura_hora": "15:00",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1059-2026": {
       "numero": "EA-913003989-N1059-2026",
@@ -18276,9 +18276,9 @@
       "objeto": "Difusión de Programas y Actividades Gubernamentales",
       "solicitante": "la Procuraduría General de Justicia del Estado de Hidalgo",
       "fecha_detectada": "2026-12-16",
-      "intentos_pdf": 1,
       "junta_hora": "18:30",
-      "apertura_hora": "15:30"
+      "apertura_hora": "15:30",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1060-2026": {
       "numero": "EA-913003989-N1060-2026",
@@ -18294,9 +18294,9 @@
       "objeto": "Alimentación para Personas",
       "solicitante": "la Procuraduría General de Justicia del Estado de Hidalgo",
       "fecha_detectada": "2026-12-16",
-      "intentos_pdf": 1,
       "junta_hora": "19:00",
-      "apertura_hora": "16:00"
+      "apertura_hora": "16:00",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1061-2026": {
       "numero": "EA-913003989-N1061-2026",
@@ -18312,9 +18312,9 @@
       "objeto": "Muebles de Oficina y Estantería",
       "solicitante": "la Subsecretaría de Prevención y Coordinación Institucional de la Secretaría de Seguridad Pública del Poder Ejecutivo del Estado de Hidalgo",
       "fecha_detectada": "2026-12-16",
-      "intentos_pdf": 1,
       "junta_hora": "13:00",
-      "apertura_hora": "11:30"
+      "apertura_hora": "11:30",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1062-2026": {
       "numero": "EA-913003989-N1062-2026",
@@ -18330,9 +18330,9 @@
       "objeto": "Vehículos y Equipo Terrestre",
       "solicitante": "el Colegio de Estudios Científicos y Tecnológicos del Estado de Hidalgo",
       "fecha_detectada": "2026-12-16",
-      "intentos_pdf": 1,
       "junta_hora": "13:30",
-      "apertura_hora": "12:00"
+      "apertura_hora": "12:00",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1063-2026": {
       "numero": "EA-913003989-N1063-2026",
@@ -18348,9 +18348,9 @@
       "objeto": "Seguros",
       "solicitante": "la Subdirección de Almacenes e Inventarios del Sistema para el Desarrollo Integral de la Familia del Estado de Hidalgo",
       "fecha_detectada": "2026-12-16",
-      "intentos_pdf": 1,
       "junta_hora": "14:00",
-      "apertura_hora": "12:30"
+      "apertura_hora": "12:30",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1064-2026": {
       "numero": "EA-913003989-N1064-2026",
@@ -18366,9 +18366,9 @@
       "objeto": "Formas Valoradas",
       "solicitante": "la Dirección General de Cambio Climático de la Secretaría de Medio Ambiente y Recursos Naturales del Estado de Hidalgo",
       "fecha_detectada": "2026-12-16",
-      "intentos_pdf": 1,
       "junta_hora": "14:30",
-      "apertura_hora": "13:00"
+      "apertura_hora": "13:00",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1065-2026": {
       "numero": "EA-913003989-N1065-2026",
@@ -18384,9 +18384,9 @@
       "objeto": "Vehículos y Equipo Terrestre",
       "solicitante": "la Dirección General de Prevención y Reinserción Social de la Secretaría de Seguridad Pública del Poder Ejecutivo del Estado de Hidalgo",
       "fecha_detectada": "2026-12-16",
-      "intentos_pdf": 1,
       "junta_hora": "15:00",
-      "apertura_hora": "13:30"
+      "apertura_hora": "13:30",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1066-2026": {
       "numero": "EA-913003989-N1066-2026",
@@ -18402,9 +18402,9 @@
       "objeto": "Activos Intangibles",
       "solicitante": "la Dirección General de Innovación Gubernamental de la Oficialía Mayor del Poder Ejecutivo del Estado de Hidalgo",
       "fecha_detectada": "2026-12-16",
-      "intentos_pdf": 1,
       "junta_hora": "15:30",
-      "apertura_hora": "14:00"
+      "apertura_hora": "14:00",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1067-2026": {
       "numero": "EA-913003989-N1067-2026",
@@ -18420,9 +18420,9 @@
       "objeto": "Servicios Integrales de Infraestructura de Computo",
       "solicitante": "la Dirección de Tecnologías de la Información y Comunicaciones del Instituto Catastral del Estado de Hidalgo",
       "fecha_detectada": "2026-12-16",
-      "intentos_pdf": 1,
       "junta_hora": "16:00",
-      "apertura_hora": "14:30"
+      "apertura_hora": "14:30",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1068-2026": {
       "numero": "EA-913003989-N1068-2026",
@@ -18438,9 +18438,9 @@
       "objeto": "Equipamiento y Mobiliario de la Casa de La Mujer Indígena",
       "solicitante": "la Comisión Estatal para el Desarrollo Sostenible de los Pueblos Indígenas",
       "fecha_detectada": "2026-12-16",
-      "intentos_pdf": 1,
       "junta_hora": "16:30",
-      "apertura_hora": "15:00"
+      "apertura_hora": "15:00",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1069-2026": {
       "numero": "EA-913003989-N1069-2026",
@@ -18456,9 +18456,9 @@
       "objeto": "Refacciones y Accesorios Menores de Equipo de Cómputo y Tecnologías de la Información (Segundo Procedimiento)",
       "solicitante": "la Subsecretaría de Prevención y Coordinación Institucional de la Secretaría de Seguridad Pública del Poder Ejecutivo del Estado de Hidalgo",
       "fecha_detectada": "2026-12-16",
-      "intentos_pdf": 1,
       "junta_hora": "17:00",
-      "apertura_hora": "15:30"
+      "apertura_hora": "15:30",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1070-2026": {
       "numero": "EA-913003989-N1070-2026",
@@ -18474,9 +18474,9 @@
       "objeto": "Gastos de Orden Social y Cultural",
       "solicitante": "la Dirección General de Administración de la Oficialía Mayor del Poder Ejecutivo del Estado de Hidalgo en conjunto con la Coordinación de Administración y la Dirección General de Programas Turísticos y Alianzas Estratégicas ambas de la Secretaría de Turismo del Poder Ejecutivo del Estado de Hidalgo",
       "fecha_detectada": "2026-12-16",
-      "intentos_pdf": 1,
       "junta_hora": "17:30",
-      "apertura_hora": "16:00"
+      "apertura_hora": "16:00",
+      "intentos_pdf": 1
     }
   }
 }
