@@ -18464,7 +18464,7 @@
       "numero": "EA-913003989-N1070-2026",
       "convocatoria": "195",
       "fecha_publicacion": "2026-12-15",
-      "junta_aclaraciones": "2026-12-18",
+      "junta_aclaraciones": null,
       "apertura": null,
       "fallo": null,
       "junta_prog": "2026-12-18",
@@ -18852,9 +18852,9 @@
       "objeto": "Bienes y Equipo para el Centro Regulador de Urgencias Médicas del Estado de Hidalgo (CRUM)",
       "solicitante": "la Secretaría de Salud del Poder Ejecutivo del Estado de Hidalgo, a través del Centro Regulador de Urgencias Médicas del Estado de Hidalgo",
       "fecha_detectada": "2026-12-21",
-      "intentos_pdf": 1,
       "junta_hora": "17:00",
-      "apertura_hora": "15:00"
+      "apertura_hora": "15:00",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1092-2026": {
       "numero": "EA-913003989-N1092-2026",
@@ -18870,9 +18870,9 @@
       "objeto": "Vestuario y Uniforme",
       "solicitante": "la Subsecretaría de Operación Policial de la Secretaría de Seguridad Pública del Poder Ejecutivo del Estado de Hidalgo",
       "fecha_detectada": "2026-12-21",
-      "intentos_pdf": 1,
       "junta_hora": "17:30",
-      "apertura_hora": "15:30"
+      "apertura_hora": "15:30",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1093-2026": {
       "numero": "EA-913003989-N1093-2026",
@@ -18888,9 +18888,9 @@
       "objeto": "Servicio de Suministro de Gas Licuado de Petróleo",
       "solicitante": "la Dirección General de Recursos Materiales de la Oficialía Mayor del Poder Ejecutivo del Estado de Hidalgo",
       "fecha_detectada": "2026-12-21",
-      "intentos_pdf": 1,
       "junta_hora": "18:00",
-      "apertura_hora": "16:00"
+      "apertura_hora": "16:00",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1094-2026": {
       "numero": "EA-913003989-N1094-2026",
@@ -18906,9 +18906,9 @@
       "objeto": "Muebles de Oficina, Estantería y Equipo de Administración, Equipos Menores de Comunicación, Sistemas de Aire Acondicionado, Calefacción y de Refrigeración",
       "solicitante": "la Dirección General de Administración de la Oficialía Mayor del Poder Ejecutivo del Estado de Hidalgo",
       "fecha_detectada": "2026-12-21",
-      "intentos_pdf": 1,
       "junta_hora": "18:30",
-      "apertura_hora": "16:30"
+      "apertura_hora": "16:30",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1095-2026": {
       "numero": "EA-913003989-N1095-2026",
@@ -18940,9 +18940,9 @@
       "objeto": null,
       "solicitante": null,
       "fecha_detectada": "2026-12-21",
-      "intentos_pdf": 1,
       "junta_hora": "19:30",
-      "apertura_hora": "17:30"
+      "apertura_hora": "17:30",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1097-2026": {
       "numero": "EA-913003989-N1097-2026",
@@ -18958,9 +18958,9 @@
       "objeto": "Artículos Metálicos para la Construcción",
       "solicitante": "la Dirección General de Conservación de Carreteras Estatales de la Secretaría de Infraestructura Pública y Desarrollo Urbano Sostenible del Poder Ejecutivo del Estado de Hidalgo",
       "fecha_detectada": "2026-12-21",
-      "intentos_pdf": 1,
       "junta_hora": "20:00",
-      "apertura_hora": "18:00"
+      "apertura_hora": "18:00",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1098-2026": {
       "numero": "EA-913003989-N1098-2026",
@@ -18976,9 +18976,9 @@
       "objeto": "Cemento y Productos de Concreto",
       "solicitante": "la Dirección General de Conservación de Carreteras Estatales de la Secretaría de Infraestructura Pública y Desarrollo Urbano Sostenible del Poder Ejecutivo del Estado de Hidalgo",
       "fecha_detectada": "2026-12-21",
-      "intentos_pdf": 1,
       "junta_hora": "20:30",
-      "apertura_hora": "18:30"
+      "apertura_hora": "18:30",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1099-2026": {
       "numero": "EA-913003989-N1099-2026",
@@ -18994,9 +18994,9 @@
       "objeto": null,
       "solicitante": null,
       "fecha_detectada": "2026-12-21",
-      "intentos_pdf": 1,
       "junta_hora": "21:00",
-      "apertura_hora": "19:00"
+      "apertura_hora": "19:00",
+      "intentos_pdf": 1
     },
     "EA-913003989-N1100-2026": {
       "numero": "EA-913003989-N1100-2026",
@@ -19012,9 +19012,9 @@
       "objeto": "Arrendamiento de Vehículos y Equipo de Transporte",
       "solicitante": "la Dirección General de Recursos Materiales de la Oficialía Mayor del Poder Ejecutivo del Estado de Hidalgo en conjunto con la Procuraduría General de Justicia del Estado de Hidalgo",
       "fecha_detectada": "2026-12-21",
-      "intentos_pdf": 1,
       "junta_hora": "21:30",
-      "apertura_hora": "19:30"
+      "apertura_hora": "19:30",
+      "intentos_pdf": 1
     }
   }
 }
